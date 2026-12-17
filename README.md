@@ -1,5 +1,7 @@
 # 林業政策與法規知識網（Forest Law Knowledge Web）
 
+> ⚠️ **本 repo 已停用並封存（2026-12-17）**。網站已搬遷至 https://cct7366488-collab.github.io/forestry-policy-knowledge/ ，原始碼請見 [cct7366488-collab/forestry-policy-knowledge](https://github.com/cct7366488-collab/forestry-policy-knowledge)。本 repo 保留開發歷史，舊網址各頁會自動轉址至新站對應頁面。
+
 > 基於 NotebookLM「森林經營管理相關法規」之互動式教材  
 > 整合大學林業科系講義、正式課本文章、NotebookLM 產生之簡報投影片、互動題庫，以及科普文章。
 
